@@ -1,0 +1,10 @@
+09:40:59 **** Build of configuration Debug for project tim ****
+make -j18 all 
+arm-none-eabi-size  tim.elf 
+   text	   data	    bss	    dec	    hex	filename
+  33628	    468	   2260	  36356	   8e04	tim.elf
+Finished building: default.size.stdout
+ 
+
+09:41:00 Build Finished. 0 errors, 0 warnings. (took 1s.3ms)
+

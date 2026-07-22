@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move &apos;STM32F103C8TX_FLASH.ld&apos; to &apos;aht20.c&apos;" description="Move &apos;STM32F103C8TX_FLASH.ld&apos; to &apos;aht20.c&apos;" destination="/aht20.c" element1="/ADC/STM32F103C8TX_FLASH.ld" flags="7" id="org.eclipse.ltk.core.refactoring.move.resources" resources="1" stamp="1777167687583" updateReferences="true"/>
+</session>

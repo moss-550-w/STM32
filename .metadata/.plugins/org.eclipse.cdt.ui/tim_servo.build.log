@@ -1,0 +1,10 @@
+16:05:53 **** Incremental Build of configuration Debug for project tim_servo ****
+make -j18 all 
+arm-none-eabi-size  tim_servo.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8280	     12	   1644	   9936	   26d0	tim_servo.elf
+Finished building: default.size.stdout
+ 
+
+16:05:53 Build Finished. 0 errors, 0 warnings. (took 553ms)
+

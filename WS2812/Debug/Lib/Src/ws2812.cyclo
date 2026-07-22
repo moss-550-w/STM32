@@ -1,0 +1,4 @@
+../Lib/Src/ws2812.c:10:6:WS2812_Set	1
+../Lib/Src/ws2812.c:16:6:WS2812_SetAll	2
+../Lib/Src/ws2812.c:22:6:WS2812_Update	6
+../Lib/Src/ws2812.c:50:6:WS2812_GradientUpdate	5

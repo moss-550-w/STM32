@@ -1,0 +1,10 @@
+15:26:42 **** Incremental Build of configuration Debug for project pwm_LED ****
+make -j18 all 
+arm-none-eabi-size  pwm_LED.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8156	     12	   1644	   9812	   2654	pwm_LED.elf
+Finished building: default.size.stdout
+ 
+
+15:26:43 Build Finished. 0 errors, 0 warnings. (took 602ms)
+

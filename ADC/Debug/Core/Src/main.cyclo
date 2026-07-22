@@ -1,0 +1,10 @@
+../Core/Src/main.c:70:7:ADC2Resistance	1
+../Core/Src/main.c:74:7:resistance2Temperature	1
+../Core/Src/main.c:81:6:HAL_ADC_ConvHalfCpltCallback	2
+../Core/Src/main.c:94:5:main	1
+../Core/Src/main.c:144:6:SystemClock_Config	4
+../Core/Src/main.c:191:13:MX_ADC1_Init	6
+../Core/Src/main.c:265:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:296:13:MX_DMA_Init	1
+../Core/Src/main.c:314:13:MX_GPIO_Init	1
+../Core/Src/main.c:337:6:Error_Handler	1

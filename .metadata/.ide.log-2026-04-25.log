@@ -1,0 +1,50 @@
+2026-04-25 18:40:14,216 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-04-25 18:40:14,225 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-04-25 18:40:14,226 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-04-25 18:40:22,353 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-04-25 18:40:22,353 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-04-25 18:40:22,355 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-04-25 18:40:39,577 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-04-25 18:40:41,579 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out
+2026-04-25 18:42:20,346 [ERROR] ConfigurationRetriever:142 - IOException on connection: Read timed out
+2026-04-25 18:45:39,108 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 851613816 Bytes (1073741824)
+2026-04-25 18:45:39,276 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 864273488 Bytes (1073741824)
+2026-04-25 18:45:40,356 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 915653712 Bytes (1073741824)
+2026-04-25 18:45:40,469 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2026-04-25 18:45:40,469 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: TIM1_8F1
+2026-04-25 18:45:40,469 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2026-04-25 18:45:40,470 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2026-04-25 18:45:40,470 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2026-04-25 18:45:40,471 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2026-04-25 18:45:40,543 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\MXTmpFiles\license.tmp_save
+2026-04-25 18:45:40,610 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\MXTmpFiles\license.tmp
+2026-04-25 18:45:40,636 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\Core\Src\gpio.c_save
+2026-04-25 18:45:40,766 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\Core\Src\gpio.c
+2026-04-25 18:45:40,774 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\Core\Inc\gpio.h_save
+2026-04-25 18:45:40,851 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\Core\Inc\gpio.h
+2026-04-25 18:45:40,931 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\Core\Src\tim.c_save
+2026-04-25 18:45:41,101 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\Core\Src\tim.c
+2026-04-25 18:45:41,108 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\Core\Inc\tim.h_save
+2026-04-25 18:45:41,178 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\Core\Inc\tim.h
+2026-04-25 18:45:41,195 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\Core\Src\stm32f1xx_it.c_save
+2026-04-25 18:45:41,272 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\Core\Src\stm32f1xx_it.c
+2026-04-25 18:45:41,282 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\Core\Inc\stm32f1xx_it.h_save
+2026-04-25 18:45:41,347 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\Core\Inc\stm32f1xx_it.h
+2026-04-25 18:45:41,364 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\Core\Src\stm32f1xx_hal_msp.c_save
+2026-04-25 18:45:41,450 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\Core\Src\stm32f1xx_hal_msp.c
+2026-04-25 18:45:41,458 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\MXTmpFiles\system.tmp_save
+2026-04-25 18:45:41,523 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\MXTmpFiles\system.tmp
+2026-04-25 18:45:41,537 [INFO] CodeEngine:321 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\Core\Inc\stm32f1xx_hal_conf.h_save
+2026-04-25 18:45:41,604 [INFO] CodeEngine:345 - Generated code: D:\CODE\STM32\PWM_elec\Core\Inc\stm32f1xx_hal_conf.h
+2026-04-25 18:45:41,640 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\Core\Inc\main.h_save
+2026-04-25 18:45:41,714 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\Core\Inc\main.h
+2026-04-25 18:45:41,722 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\PWM_elec\Core\Src\main.c_save
+2026-04-25 18:45:41,825 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\PWM_elec\Core\Src\main.c
+2026-04-25 18:45:42,354 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 239mS.
+2026-04-25 18:45:42,359 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2026-04-25 18:45:42,413 [INFO] ConfigFileManager:1595 - The Die is : DIE410
+2026-04-25 18:45:47,672 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 5310mS.
+2026-04-25 18:45:47,675 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 2mS.
+2026-04-25 18:45:47,688 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 0mS.
+2026-04-25 18:45:49,901 [ERROR] ConfigurationRetriever:142 - IOException on connection: Read timed out
+2026-04-25 18:45:50,585 [ERROR] ConfigurationRetriever:142 - IOException on connection: Connect timed out

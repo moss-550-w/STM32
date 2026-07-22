@@ -1,0 +1,10 @@
+13:19:16 **** Incremental Build of configuration Debug for project WS2812 ****
+make -j18 all 
+arm-none-eabi-size  WS2812.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23540	     12	   2700	  26252	   668c	WS2812.elf
+Finished building: default.size.stdout
+ 
+
+13:19:16 Build Finished. 0 errors, 0 warnings. (took 467ms)
+

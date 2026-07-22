@@ -1,0 +1,7 @@
+../App/Src/task_main.c:67:6:onKnobForward	13
+../App/Src/task_main.c:113:6:onKnobBackward	14
+../App/Src/task_main.c:162:6:onKnobPressed	3
+../App/Src/task_main.c:184:6:showTime	1
+../App/Src/task_main.c:201:6:showCursor	3
+../App/Src/task_main.c:216:6:MainTaskInit	1
+../App/Src/task_main.c:230:6:MainTask	2

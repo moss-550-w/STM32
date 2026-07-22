@@ -1,0 +1,7 @@
+../Lib/Src/kk_rtc.c:11:26:RTC_EnterInitMode	24	static
+../Lib/Src/kk_rtc.c:37:26:RTC_ExitInitMode	24	static
+../Lib/Src/kk_rtc.c:63:26:RTC_WriteTimeCounter	24	static
+../Lib/Src/kk_rtc.c:95:17:RTC_ReadTimeCounter	32	static
+../Lib/Src/kk_rtc.c:123:19:KK_RTC_SetTime	24	static
+../Lib/Src/kk_rtc.c:132:12:KK_RTC_GetTime	24	static
+../Lib/Src/kk_rtc.c:137:6:KK_RTC_Init	48	static

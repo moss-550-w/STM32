@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Delete resource &apos;aht20.c&apos;" deleteContents="true" description="Delete resource &apos;aht20.c&apos;" element1="/aht20.c" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1777252271002"/>&#x0A;<refactoring comment="Delete resource &apos;PWM_elec/App&apos;" deleteContents="false" description="Delete resource &apos;PWM_elec/App&apos;" element1="/PWM_elec/App" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1777252423964"/>
+</session>

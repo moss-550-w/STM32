@@ -1,0 +1,10 @@
+09:40:35 **** Build of configuration Debug for project distant ****
+make -j18 all 
+arm-none-eabi-size  distant.elf 
+   text	   data	    bss	    dec	    hex	filename
+  32412	    468	   3364	  36244	   8d94	distant.elf
+Finished building: default.size.stdout
+ 
+
+09:40:36 Build Finished. 0 errors, 0 warnings. (took 1s.135ms)
+

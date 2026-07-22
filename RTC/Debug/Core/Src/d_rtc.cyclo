@@ -1,0 +1,7 @@
+../Core/Src/d_rtc.c:13:26:RTC_EnterInitMode	3
+../Core/Src/d_rtc.c:39:26:RTC_ExitInitMode	3
+../Core/Src/d_rtc.c:65:26:RTC_WriteTimeCounter	3
+../Core/Src/d_rtc.c:97:17:RTC_ReadTimeCounter	2
+../Core/Src/d_rtc.c:125:19:D_RTC_SetTime	1
+../Core/Src/d_rtc.c:134:12:D_RTC_GetTime	1
+../Core/Src/d_rtc.c:144:6:D_RTC_Init	3

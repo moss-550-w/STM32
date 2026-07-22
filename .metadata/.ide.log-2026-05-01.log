@@ -1,0 +1,9 @@
+2026-05-02 09:03:29,522 [INFO] MainUpdater:2872 - connection check result : 10
+2026-05-02 09:03:29,990 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2026-05-02 09:03:29,998 [INFO] MultiScanPanel:200 - Auto-refresh data requested => check proxy status ongoing
+2026-05-02 09:03:30,003 [INFO] FinderPluginLoader:96 - Searching for filters in installed packs
+2026-05-02 09:03:33,462 [INFO] LoadUrlFilesThread:185 - End of LoadServerUrlFiles without Thread
+2026-05-02 09:03:33,463 [INFO] DetailPanel:341 - Set advertising image to C:/Users/daibo/STM32Cube/Repository/\en.prom-stm32wba2-stm32-nucleo-board-0426.png
+2026-05-02 09:07:53,974 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2026-05-02 09:07:54,434 [INFO] ApiDb:448 - Save user favorites file C:\Users\daibo/.stm32cubeide/favorites.mcus.txt: 1 item(s)
+2026-05-02 09:07:54,436 [INFO] ApiDb:452 - User favorites MCUs=[STM32F103C8T6]

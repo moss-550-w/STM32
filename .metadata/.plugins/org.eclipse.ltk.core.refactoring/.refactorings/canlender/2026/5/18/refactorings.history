@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;canlender/App/Core&apos; to &apos;1&apos;" description="Rename resource &apos;Core&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="App/Core" name="1" stamp="1777602457550" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;canlender/App/1&apos; to &apos;Core&apos;" description="Rename resource &apos;1&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="App/1" name="Core" stamp="1777602469638" updateReferences="true"/>
+</session>

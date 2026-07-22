@@ -1,0 +1,134 @@
+2026-04-27 09:25:58,599 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Exception in thread "AWT-EventQueue-0" java.awt.IllegalComponentStateException: component must be showing on the screen to determine its location
+2026-04-27 09:25:58,629 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.getLocationOnScreen_NoTreeLock(Component.java:2113)
+2026-04-27 09:25:58,631 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.getLocationOnScreen(Component.java:2087)
+2026-04-27 09:25:58,633 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/javax.swing.JPopupMenu.show(JPopupMenu.java:982)
+2026-04-27 09:25:58,635 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/javax.swing.plaf.basic.BasicComboPopup.show(BasicComboPopup.java:235)
+2026-04-27 09:25:58,638 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/javax.swing.plaf.basic.BasicComboPopup.togglePopup(BasicComboPopup.java:1265)
+2026-04-27 09:25:58,640 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/javax.swing.plaf.basic.BasicComboPopup$Handler.mousePressed(BasicComboPopup.java:936)
+2026-04-27 09:25:58,642 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6618)
+2026-04-27 09:25:58,646 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+2026-04-27 09:25:58,648 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+2026-04-27 09:25:58,651 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+2026-04-27 09:25:58,653 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+2026-04-27 09:25:58,655 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+2026-04-27 09:25:58,659 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+2026-04-27 09:25:58,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/javax.swing.plaf.basic.BasicTableUI$Handler.repostEvent(BasicTableUI.java:978)
+2026-04-27 09:25:58,664 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/javax.swing.plaf.basic.BasicTableUI$Handler.adjustSelection(BasicTableUI.java:1140)
+2026-04-27 09:25:58,665 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/javax.swing.plaf.basic.BasicTableUI$Handler.mousePressed(BasicTableUI.java:1068)
+2026-04-27 09:25:58,667 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.AWTEventMulticaster.mousePressed(AWTEventMulticaster.java:288)
+2026-04-27 09:25:58,670 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.AWTEventMulticaster.mousePressed(AWTEventMulticaster.java:287)
+2026-04-27 09:25:58,673 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.AWTEventMulticaster.mousePressed(AWTEventMulticaster.java:287)
+2026-04-27 09:25:58,675 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.AWTEventMulticaster.mousePressed(AWTEventMulticaster.java:287)
+2026-04-27 09:25:58,676 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6618)
+2026-04-27 09:25:58,678 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398)
+2026-04-27 09:25:58,680 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.processEvent(Component.java:6386)
+2026-04-27 09:25:58,683 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Container.processEvent(Container.java:2266)
+2026-04-27 09:25:58,684 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4996)
+2026-04-27 09:25:58,687 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324)
+2026-04-27 09:25:58,689 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+2026-04-27 09:25:58,692 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948)
+2026-04-27 09:25:58,694 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572)
+2026-04-27 09:25:58,696 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516)
+2026-04-27 09:25:58,699 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310)
+2026-04-27 09:25:58,701 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4828)
+2026-04-27 09:25:58,703 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775)
+2026-04-27 09:25:58,706 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)
+2026-04-27 09:25:58,708 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)
+2026-04-27 09:25:58,710 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+2026-04-27 09:25:58,712 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+2026-04-27 09:25:58,716 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98)
+2026-04-27 09:25:58,717 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747)
+2026-04-27 09:25:58,720 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745)
+2026-04-27 09:25:58,722 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+2026-04-27 09:25:58,724 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)
+2026-04-27 09:25:58,727 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744)
+2026-04-27 09:25:58,728 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)
+2026-04-27 09:25:58,729 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)
+2026-04-27 09:25:58,731 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)
+2026-04-27 09:25:58,732 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)
+2026-04-27 09:25:58,733 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+2026-04-27 09:25:58,733 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)
+2026-04-27 09:26:05,839 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-04-27 09:26:27,744 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2026-04-27 09:26:27,744 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2026-04-27 09:26:27,744 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2026-04-27 09:26:27,744 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2026-04-27 09:26:27,764 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2026-04-27 09:26:27,764 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2026-04-27 09:26:27,781 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2026-04-27 09:26:27,781 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2026-04-27 09:27:17,229 [INFO] Gpio:278 - dependency for GPIO [I2C1, RCC, SYS, TIM1, USART2]
+2026-04-27 09:27:45,926 [INFO] Gpio:278 - dependency for GPIO [I2C1, RCC, SYS, TIM1, USART2]
+2026-04-27 09:27:45,963 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2026-04-27 09:27:45,963 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2026-04-27 09:27:48,616 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2026-04-27 09:27:48,616 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2026-04-27 09:27:48,616 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2026-04-27 09:27:48,616 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2026-04-27 09:27:48,665 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-04-27 09:27:48,711 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2026-04-27 09:27:48,711 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2026-04-27 09:27:48,717 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2026-04-27 09:27:48,717 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2026-04-27 09:28:13,314 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 796719024 Bytes (1073741824)
+2026-04-27 09:28:13,560 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 813440760 Bytes (1073741824)
+2026-04-27 09:28:14,833 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 882120440 Bytes (1073741824)
+2026-04-27 09:28:15,881 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RTC
+2026-04-27 09:28:15,881 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2026-04-27 09:28:15,881 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: USART
+2026-04-27 09:28:15,881 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: TIM1_8F1
+2026-04-27 09:28:15,881 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2026-04-27 09:28:15,882 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2026-04-27 09:28:15,882 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2026-04-27 09:28:15,882 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: I2C
+2026-04-27 09:28:15,883 [INFO] CodeGenerator:892 - code generatio: config db path: C:\ST\STM32CubeIDE_1.19.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.15.0.202507011659\\db\
+2026-04-27 09:28:15,884 [WARN] IP:2250 - I2C_Coeff_DF not found: check if there is a RefParameter without a condition.
+2026-04-27 09:28:15,884 [WARN] IP:2250 - Analog_Filter not found: check if there is a RefParameter without a condition.
+2026-04-27 09:28:16,354 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\MXTmpFiles\license.tmp_save
+2026-04-27 09:28:16,735 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\MXTmpFiles\license.tmp
+2026-04-27 09:28:16,791 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Src\gpio.c_save
+2026-04-27 09:28:17,126 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Src\gpio.c
+2026-04-27 09:28:17,138 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Inc\gpio.h_save
+2026-04-27 09:28:17,342 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Inc\gpio.h
+2026-04-27 09:28:17,551 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Src\i2c.c_save
+2026-04-27 09:28:17,772 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Src\i2c.c
+2026-04-27 09:28:17,783 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Inc\i2c.h_save
+2026-04-27 09:28:17,909 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Inc\i2c.h
+2026-04-27 09:28:17,925 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Src\rtc.c_save
+2026-04-27 09:28:18,082 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Src\rtc.c
+2026-04-27 09:28:18,091 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Inc\rtc.h_save
+2026-04-27 09:28:18,216 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Inc\rtc.h
+2026-04-27 09:28:18,237 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Src\tim.c_save
+2026-04-27 09:28:18,485 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Src\tim.c
+2026-04-27 09:28:18,493 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Inc\tim.h_save
+2026-04-27 09:28:18,610 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Inc\tim.h
+2026-04-27 09:28:18,628 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Src\usart.c_save
+2026-04-27 09:28:18,767 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Src\usart.c
+2026-04-27 09:28:18,777 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Inc\usart.h_save
+2026-04-27 09:28:18,872 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Inc\usart.h
+2026-04-27 09:28:18,892 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Src\stm32f1xx_it.c_save
+2026-04-27 09:28:19,158 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Src\stm32f1xx_it.c
+2026-04-27 09:28:19,171 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Inc\stm32f1xx_it.h_save
+2026-04-27 09:28:19,298 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Inc\stm32f1xx_it.h
+2026-04-27 09:28:19,326 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Src\stm32f1xx_hal_msp.c_save
+2026-04-27 09:28:19,627 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Src\stm32f1xx_hal_msp.c
+2026-04-27 09:28:19,634 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\MXTmpFiles\system.tmp_save
+2026-04-27 09:28:19,706 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\MXTmpFiles\system.tmp
+2026-04-27 09:28:19,723 [INFO] CodeEngine:321 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Inc\stm32f1xx_hal_conf.h_save
+2026-04-27 09:28:19,852 [INFO] CodeEngine:345 - Generated code: D:\CODE\STM32\canlender\Core\Inc\stm32f1xx_hal_conf.h
+2026-04-27 09:28:19,890 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Inc\main.h_save
+2026-04-27 09:28:19,986 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Inc\main.h
+2026-04-27 09:28:19,992 [INFO] CodeEngine:265 - oldGeneratedFile, D:\CODE\STM32\canlender\Core\Src\main.c_save
+2026-04-27 09:28:20,104 [INFO] CodeEngine:289 - Generated code: D:\CODE\STM32\canlender\Core\Src\main.c
+2026-04-27 09:28:20,472 [INFO] ProjectBuilder:3606 - Time for Copy HAL[1] : 221mS.
+2026-04-27 09:28:20,475 [INFO] ProjectBuilder:5216 - Project Generator version: 4.7.0-B52
+2026-04-27 09:28:20,551 [INFO] ConfigFileManager:1595 - The Die is : DIE410
+2026-04-27 09:28:22,378 [INFO] ProjectBuilder:5496 - Time for Generating toolchain IDE Files: 1903mS.
+2026-04-27 09:28:22,379 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 1mS.
+2026-04-27 09:28:22,385 [INFO] ProjectBuilder:3463 - Time for Copy CMSIS : 1mS.
+2026-04-27 09:37:09,697 [INFO] MainUpdater:2872 - connection check result : 10
+2026-04-27 09:37:10,625 [INFO] CheckServerUpdateThread:120 - End of CheckServer Thread
+2026-04-27 09:37:15,418 [INFO] DocFrame:73 - Open Documents window for MCU STM32F103C8
+2026-04-27 09:37:47,622 [INFO] McuFinderGlobals:63 - Set McuFinder mode to 2 (CubeIDE integrated)
+2026-04-27 09:37:47,624 [INFO] UserAuth:171 - activating auth plugin
+2026-04-27 09:37:47,635 [INFO] UserAuth:487 - Internet connection configuration mode: 1
